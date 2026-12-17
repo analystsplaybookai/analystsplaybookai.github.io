@@ -252,3 +252,26 @@ main .formkit-form[data-uid][data-format] [data-style="clean"]{padding:0!importa
 main .formkit-form[data-uid][data-format] .formkit-input{font-family:"DM Sans",system-ui,sans-serif!important;font-size:15px!important;color:#141210!important}
 main .formkit-form[data-uid][data-format] .formkit-input:focus{border-color:#8C6614!important;outline:none!important}
 main .formkit-form[data-uid][data-format] .formkit-submit{font-family:"DM Sans",system-ui,sans-serif!important;font-weight:700!important;letter-spacing:.1em!important;text-transform:uppercase!important;font-size:13px!important}
+
+/* Dec 17, 2026: slate brand (slate #36393D primary dark, gold accent, no ink fills) + five controls */
+:root{--slate:#36393D;--slate-deep:#2E3134;--slate-card:#3E4146;--slate-rule:#575B61;--slate-muted:#C9CDD2;--gold-on-slate:#E2C277}
+.btn-ink{background:var(--slate);color:var(--bone)}
+.btn-ink:hover{background:var(--slate-deep)}
+.site-head{border-top:4px solid var(--gold)}
+.site-foot{background:var(--slate);color:var(--slate-muted);border-top:4px solid var(--gold)}
+.site-foot a,.site-foot .tagline{color:var(--bone)}
+.slate{background:radial-gradient(1100px 560px at 88% 0%,rgba(212,169,69,.14),transparent 60%),var(--slate);color:var(--bone);border-top:4px solid var(--gold)}
+.slate .sec-head{border-color:var(--slate-rule);color:var(--slate-muted)}
+.slate .sec-head .label{color:var(--slate-muted)}
+.slate h2 .human{color:var(--gold)}
+.slate .lede{color:var(--slate-muted);max-width:760px}
+.controls .card{background:var(--slate-card);border-color:var(--slate-rule);border-top:4px solid var(--gold)}
+.controls .num{font-family:var(--caps);font-weight:700;font-size:48px;line-height:1;color:var(--gold);margin-bottom:12px}
+.controls h3.caps{color:var(--bone);font-size:19px}
+.controls .card p.human{color:var(--bone);font-size:21px;line-height:1.2;margin:2px 0 18px}
+.controls .measure{margin-top:auto!important;padding-top:14px;border-top:1px solid var(--slate-rule);color:var(--slate-muted)!important;font-size:15px!important}
+.controls .measure .label{display:block;font-size:11px;color:var(--gold-on-slate);margin-bottom:4px}
+.tie{font-size:clamp(24px,3vw,32px);margin:40px 0 0;max-width:860px}
+.after-meter{margin:28px 0 0;font-size:17px}
+.after-meter .label{margin-right:8px;font-size:11px}
+#about .statement{font-family:var(--serif);font-style:italic;font-weight:600;font-size:26px;line-height:1.25;color:var(--ink)!important;margin-bottom:18px}
