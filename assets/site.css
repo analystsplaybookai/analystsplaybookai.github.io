@@ -299,3 +299,40 @@ main .formkit-form[data-uid][data-format] .formkit-input:focus{border-color:var(
 .mist .controls .card p.human{color:var(--steel)}
 .mist .controls .measure{border-top-color:#DCE5EE;color:#4A535D!important}
 .mist .controls .measure .label{color:var(--gold-text)}
+
+/* Dec 17, 2026 (her ask): the Five controls look site-wide. Mist blue or white grounds, black titles,
+   steel blue subtitles and italic lines, white cards with steel top bars, gold only as an accent
+   (numbers, small labels, the hero's last data point). Slate footer stays as the one dark contrast. */
+:root{--mist-rule:#D5E0EA;--mist-line:#C9D6E2;--blue-text:#3D4752}
+.stone,.light-band,#waitlist{background:radial-gradient(1000px 520px at 88% 0%,rgba(143,176,204,.30),transparent 60%),var(--mist)}
+.stone .sec-head,.light-band .sec-head{border-color:var(--mist-line)}
+h2 .human,.post h1 .human,.light-band .gold,.hero h1 .human,.hero .note .gold{color:var(--steel)!important}
+.card,.stone .card{background:#fff;border:1px solid var(--mist-rule);border-top:4px solid var(--steel)}
+.meter .card{border-top-color:var(--steel)}
+.tag{color:var(--steel)}
+.tag.solid{background:var(--steel);border-color:var(--steel);color:#fff}
+summary::after{color:var(--steel)}
+.legal a,.light-band a:not(.btn),.hero .note a{color:var(--steel)}
+.site-head{border-top:4px solid var(--steel)}
+.site-foot{border-top:4px solid var(--steel)}
+.closing.light-band{background:#fff;border-top:4px solid var(--steel)}
+#free{border-top:4px solid var(--steel)!important}
+.post-banner{border-top-color:var(--steel)}
+/* Hero: mist paper with a light blue grid, light blue bars, steel trend line, gold last point */
+.hero{background:
+ url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 400' preserveAspectRatio='xMaxYMax meet'%3E%3Cg fill='%238FB0CC'%3E%3Crect x='40' y='300' width='56' height='100' opacity='.30'/%3E%3Crect x='130' y='240' width='56' height='160' opacity='.38'/%3E%3Crect x='220' y='170' width='56' height='230' opacity='.48'/%3E%3Crect x='310' y='110' width='56' height='290' opacity='.58'/%3E%3Crect x='400' y='40' width='56' height='360' opacity='.70'/%3E%3C/g%3E%3Cpolyline points='68,214 158,236 248,152 338,176 428,64' fill='none' stroke='%233F5F7D' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' opacity='.9'/%3E%3Cg fill='%233F5F7D' opacity='.9'%3E%3Ccircle cx='68' cy='214' r='4'/%3E%3Ccircle cx='158' cy='236' r='4'/%3E%3Ccircle cx='248' cy='152' r='4'/%3E%3Ccircle cx='338' cy='176' r='4'/%3E%3C/g%3E%3Ccircle cx='428' cy='64' r='8' fill='%23D4A945'/%3E%3Ccircle cx='428' cy='64' r='14' fill='none' stroke='%23D4A945' stroke-width='2' opacity='.6'/%3E%3C/svg%3E") right 3% bottom/40% auto no-repeat,
+ radial-gradient(1100px 600px at 85% 10%,rgba(143,176,204,.35),transparent 60%),
+ repeating-linear-gradient(0deg,rgba(63,95,125,.10) 0 1px,transparent 1px 160px),repeating-linear-gradient(90deg,rgba(63,95,125,.10) 0 1px,transparent 1px 160px),repeating-linear-gradient(0deg,rgba(63,95,125,.045) 0 1px,transparent 1px 32px),repeating-linear-gradient(90deg,rgba(63,95,125,.045) 0 1px,transparent 1px 32px),
+ var(--mist)}
+@media (max-width:720px){.hero{background-size:70% auto,auto,auto,auto,auto,auto,auto;background-position:right -10% bottom,0 0,0 0,0 0,0 0,0 0,0 0}}
+.hero .lede,.hero .muted{color:var(--blue-text)}
+/* About: mist grid like the hero, quote in black, marks and founder line in steel */
+#about.silk{background:radial-gradient(1000px 520px at 12% 0%,rgba(143,176,204,.30),transparent 60%),repeating-linear-gradient(0deg,rgba(63,95,125,.08) 0 1px,transparent 1px 160px),repeating-linear-gradient(90deg,rgba(63,95,125,.08) 0 1px,transparent 1px 160px),var(--mist);border-top:4px solid var(--steel)}
+#about.silk::before{color:rgba(143,176,204,.45)}
+#about.silk .quote::before,#about.silk .quote::after,#about.silk .quote-note a,#about.silk .gold{color:var(--steel)}
+#about.silk .sec-head,#about.silk .about-grid{border-color:var(--mist-line)}
+#about.silk .quote-note,#about.silk .about-grid p{color:var(--blue-text)}
+/* Article header */
+.series-head{border-top-color:var(--steel);background:radial-gradient(800px 400px at 90% 0%,rgba(143,176,204,.30),transparent 60%),repeating-linear-gradient(0deg,rgba(63,95,125,.08) 0 1px,transparent 1px 160px),repeating-linear-gradient(90deg,rgba(63,95,125,.08) 0 1px,transparent 1px 160px),var(--mist)}
+.series-head .series{color:var(--steel)}
+.tie .gold-text{color:var(--steel)}
