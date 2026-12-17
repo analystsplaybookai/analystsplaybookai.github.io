@@ -275,3 +275,15 @@ main .formkit-form[data-uid][data-format] .formkit-submit{font-family:"DM Sans",
 .after-meter{margin:28px 0 0;font-size:17px}
 .after-meter .label{margin-right:8px;font-size:11px}
 #about .statement{font-family:var(--serif);font-style:italic;font-weight:600;font-size:26px;line-height:1.25;color:var(--ink)!important;margin-bottom:18px}
+
+/* Dec 17, 2026 (her ask): steel blue buttons. Primary = solid steel blue, secondary = steel outline. Gold stays for key numbers. */
+:root{--steel:#3F5F7D;--steel-deep:#34506A;--steel-light:#8FB0CC;--mist:#EEF2F6}
+.btn-gold,.site-head .nav a.btn-gold{background:var(--steel);color:#fff;border-color:var(--steel)}
+.btn-gold:hover,.site-head .nav a.btn-gold:hover{background:var(--steel-deep);color:#fff}
+.btn-ink{background:transparent;color:var(--steel);border-color:var(--steel)}
+.btn-ink:hover{background:var(--steel);color:#fff}
+main .formkit-form[data-uid][data-format] .formkit-submit{background-color:var(--steel)!important;color:#fff!important;border-radius:0!important}
+main .formkit-form[data-uid][data-format] .formkit-submit:hover>span{background-color:rgba(255,255,255,.12)!important}
+main .formkit-form[data-uid][data-format] .formkit-input:focus{border-color:var(--steel)!important}
+.hero .btn-line-dark{border-color:var(--steel);color:var(--steel)}
+.hero .btn-line-dark:hover{background:var(--steel);color:#fff}
