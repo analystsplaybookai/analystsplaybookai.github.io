@@ -287,3 +287,15 @@ main .formkit-form[data-uid][data-format] .formkit-submit:hover>span{background-
 main .formkit-form[data-uid][data-format] .formkit-input:focus{border-color:var(--steel)!important}
 .hero .btn-line-dark{border-color:var(--steel);color:var(--steel)}
 .hero .btn-line-dark:hover{background:var(--steel);color:#fff}
+/* Dec 17, 2026 (her ask "lighten this up"): Five controls band on mist blue, white cards, steel blue top bars, gold numbers */
+.mist{background:radial-gradient(1000px 520px at 88% 0%,rgba(143,176,204,.35),transparent 60%),var(--mist);color:var(--text);border-top:4px solid var(--steel)}
+.mist .sec-head{border-color:#C9D6E2;color:var(--steel)}
+.mist .sec-head .label{color:var(--steel)}
+.mist h2 .human{color:var(--steel)}
+.mist .lede{color:#3D4752;max-width:760px}
+.mist .controls .card{background:#fff;border:1px solid #D5E0EA;border-top:4px solid var(--steel)}
+.mist .controls .num{color:var(--gold-text)}
+.mist .controls h3.caps{color:var(--text)}
+.mist .controls .card p.human{color:var(--steel)}
+.mist .controls .measure{border-top-color:#DCE5EE;color:#4A535D!important}
+.mist .controls .measure .label{color:var(--gold-text)}
