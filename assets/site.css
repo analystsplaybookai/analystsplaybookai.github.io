@@ -336,3 +336,8 @@ summary::after{color:var(--steel)}
 .series-head{border-top-color:var(--steel);background:radial-gradient(800px 400px at 90% 0%,rgba(143,176,204,.30),transparent 60%),repeating-linear-gradient(0deg,rgba(63,95,125,.08) 0 1px,transparent 1px 160px),repeating-linear-gradient(90deg,rgba(63,95,125,.08) 0 1px,transparent 1px 160px),var(--mist)}
 .series-head .series{color:var(--steel)}
 .tie .gold-text{color:var(--steel)}
+/* Dec 18, 2026: footer joins the house look (mist, steel accents) */
+.site-foot{background:var(--mist);color:#5E6670;border-top:4px solid var(--steel)}
+.site-foot .tagline{color:var(--steel)}
+.site-foot a{color:var(--steel)}
+.site-foot a:hover{color:var(--gold-text)}
