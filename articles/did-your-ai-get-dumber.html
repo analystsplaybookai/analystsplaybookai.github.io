@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Did your AI get dumber? What really happens when the model changes | The Analyst's Playbook</title>
+<meta name="description" content="A new AI model gives you a different answer to the same question. Did it go backwards? Lee Ann explains what really changed, and five steps to find out what happened to yours.">
+<link rel="canonical" href="https://analystsplaybook.ai/articles/did-your-ai-get-dumber">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://analystsplaybook.ai/articles/did-your-ai-get-dumber">
+<meta property="og:title" content="Did your AI get dumber? What really happens when the model changes">
+<meta property="og:description" content="A new AI model gives you a different answer to the same question. Did it go backwards? Lee Ann explains what really changed, and five steps to find out what happened to yours.">
+<meta property="og:image" content="https://analystsplaybook.ai/assets/og-did-your-ai-get-dumber.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://analystsplaybook.ai/assets/og-did-your-ai-get-dumber.png">
+<meta name="theme-color" content="#36393D">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png?v=steel">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=steel">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&family=DM+Sans:wght@400;600;700&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css?v=20261222a">
+<style>
+.post .layers{width:100%;border-collapse:collapse;margin:0 0 28px;border-top:4px solid var(--steel);font-size:16px;line-height:1.5}
+.post .layers th{font-size:12px;letter-spacing:.12em;text-transform:uppercase;text-align:left;color:var(--steel);background:var(--mist);padding:12px 14px}
+.post .layers td{padding:14px;border-bottom:1px solid var(--mist-rule);vertical-align:top;color:#3c3833}
+.post .layers td:first-child{font-weight:700;color:var(--text)}
+.post ol{padding-left:24px}
+.post .sources li{font-size:16px;line-height:1.5}
+@media (max-width:560px){
+.post .layers thead{position:absolute;left:-9999px}
+.post .layers tr{display:block;padding:14px 0;border-bottom:1px solid var(--mist-rule)}
+.post .layers td{display:block;padding:2px 0;border:0}
+.post .layers td[data-l]::before{content:attr(data-l) ": ";font-weight:600;color:var(--steel)}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ============ EDIT: announcement strip ============ -->
+
+<header class="site-head">
+  <div class="wrap">
+    <a href="/" aria-label="The Analyst's Playbook home"><img src="/assets/logo-light-bg.png" alt="The Analyst's Playbook" width="155" height="56"></a>
+    <nav class="nav" aria-label="Main">
+      <a href="/#modules">What's inside</a>
+      <a href="/#courses">Courses</a>
+      <a href="/#about">About</a>
+      <a class="login" href="https://community.analystsplaybook.ai/login" target="_blank" rel="noopener">Member login</a>
+      <a class="btn btn-gold" href="https://community.analystsplaybook.ai/c/base-plays" target="_blank" rel="noopener">Start Base Plays</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main"><article class="legal post">
+<header class="series-head">
+<svg viewBox="0 0 150 90" aria-hidden="true"><g fill="#8FB0CC"><rect x="8" y="62" width="18" height="28" opacity=".3"/><rect x="38" y="48" width="18" height="42" opacity=".4"/><rect x="68" y="34" width="18" height="56" opacity=".5"/><rect x="98" y="18" width="18" height="72" opacity=".65"/></g><polyline points="17,40 47,54 77,26 107,8" fill="none" stroke="#3F5F7D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><g fill="#3F5F7D"><circle cx="17" cy="40" r="2.5"/><circle cx="47" cy="54" r="2.5"/><circle cx="77" cy="26" r="2.5"/></g><circle cx="107" cy="8" r="4" fill="#D4A945"/></svg>
+<p class="series"><b>The Playbook</b> / 02 · December 2026</p>
+<h1 class="caps">Did your AI get dumber? <span class="human gold-text">What really happens when the model changes.</span></h1>
+<p class="byline muted">By Lee Ann · The Analyst's Playbook</p>
+</header>
+<p>Every time a new AI model comes out, I see the same comments. “It’s not as smart as the old one.” “It went backwards.” “My prompts are broken.”</p>
+<p>The people writing them aren’t imagining things. Their answers really did change. But a different answer isn’t always a dumber one, and the cause often isn’t the model’s intelligence.</p>
+<p>I’ve spent more than 20 years in business intelligence and analytics. When a number on a report changes, the first question is never “Is the report dumb now?” It’s “What changed underneath it?” The same question works for AI.</p>
+<h2>Start with what the AI actually knows</h2>
+<p>A model’s general knowledge lives in its <b>weights</b>: a huge file of numbers set during training. When you chat with the model, you’re using that file, not changing it. It stays the same until the company releases an update.</p>
+<p>Think of an experienced consultant who has amnesia between meetings. The expertise is there every time. But the consultant knows about <em>you</em> only from the folder you hand over.</p>
+<p>That’s why an AI answer comes from four layers, not one:</p>
+<table class="layers"><thead><tr><th>Layer</th><th>What it holds</th><th>What changes it</th></tr></thead><tbody><tr><td>Weights</td><td data-l="Holds">General knowledge and skills</td><td data-l="Changed by">A new model or an update from the company</td></tr><tr><td>Instructions</td><td data-l="Holds">Role, rules, tone, your prompts and saved skills</td><td data-l="Changed by">You, or the company that runs the app</td></tr><tr><td>Reference material</td><td data-l="Holds">Your files, documents and search results</td><td data-l="Changed by">Whoever updates the content</td></tr><tr><td>Memory</td><td data-l="Holds">Your preferences and history</td><td data-l="Changed by">The app, as you use it</td></tr></tbody></table>
+<p>A new model replaces the first layer. Your prompts, files and saved preferences can stay exactly the same and still produce a different answer, because something new is reading them.</p>
+<h2>Why the same model can answer differently twice</h2>
+<p>Before blaming an upgrade, know that the same model can give you two answers to one question. It builds a response a small piece at a time, often choosing among several reasonable next words. One different word early on can send the rest down another path.</p>
+<p>Even with that randomness turned down to zero, differences can remain. Researchers at Thinking Machines Lab sent one prompt to one model 1,000 times on that setting and <a href="https://towardsdatascience.com/why-temperature-0-isnt-deterministic/" target="_blank" rel="noopener">got 80 different responses</a>. They traced the cause to how servers group requests from many users together.</p>
+<p>So one old answer compared with one new answer proves very little.</p>
+<h2>What changes when the model changes</h2>
+<p>Hand the same recipe to a new chef. Where the recipe is exact, you get the same dish. Where it says “season to taste,” you get the new chef’s taste.</p>
+<p>Prompts work the same way. The old model filled your gaps with its habits, and you got used to them. The new one fills them differently.</p>
+<ul><li><b>It may take you more literally.</b> Anthropic’s <a href="https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices" target="_blank" rel="noopener">prompting guide</a> says that if you ask its recent models to suggest changes, you may get only suggestions, not the changes themselves.</li><li><b>It may say less, or more.</b> If you never asked for a summary, you were relying on the old model’s habit of giving one.</li><li><b>Your old workarounds may backfire.</b> The same guide advises softening “CRITICAL: YOU MUST” style commands, because newer models can overreact to them.</li></ul>
+<p>None of that means the model lost knowledge. It means your instructions had blanks in them.</p>
+<h2>The study behind “AI is getting dumber”</h2>
+<p>In 2023, researchers at Stanford and UC Berkeley compared two versions of GPT-4 released three months apart. On telling prime numbers from non-primes, <a href="https://arxiv.org/abs/2307.09009v3" target="_blank" rel="noopener">accuracy fell from 84% to 51%</a>. Headlines asked if ChatGPT was getting dumber.</p>
+<p>The full story is more interesting. In the same study, the newer GPT-4 got better at some other questions, and GPT-3.5 improved on the very same prime number test.</p>
+<p>Princeton computer scientists Arvind Narayanan and Sayash Kapoor made <a href="https://www.deeplearning.ai/the-batch/chatgpts-behavior-change-over-time" target="_blank" rel="noopener">a distinction worth remembering</a>. <b>Capability</b> is what a model can do with the right prompt. <b>Behavior</b> is how it responds to the prompt you gave it. An update can change behavior without removing the capability underneath.</p>
+<p>Kapoor suggested GPT-4 <a href="https://www.scientificamerican.com/article/yes-ai-models-can-get-worse-over-time/" target="_blank" rel="noopener">may never have been good at spotting primes</a>. Its default answer may simply have shifted from “yes” to “no.” Nobody outside the company could say for certain.</p>
+<h2>Sometimes the complaints are right</h2>
+<p>Quality can really drop, and users often notice first. Two examples from Anthropic, the company that makes Claude:</p>
+<ul><li><b>August to September 2025:</b> Three infrastructure bugs <a href="https://anthropic.com/engineering/a-postmortem-of-three-recent-issues" target="_blank" rel="noopener">degraded some of Claude’s answers</a>. Some people were affected while others saw nothing wrong, so the reports seemed to contradict each other.</li><li><b>March to April 2026:</b> Users said Claude Code, its coding tool, had gotten worse. The company traced it to <a href="https://infoq.com/news/2026/05/anthropic-claude-code-postmortem" target="_blank" rel="noopener">three product changes</a>, including a lower default setting for how hard the model thinks. It said the weights had not changed.</li></ul>
+<p>In both cases, the trouble was in the systems and settings around the model.</p>
+<p>A new model can also be truly weaker at something. Training that improves one skill can hurt another. “Better overall” is an average, and your task may not be average.</p>
+<h2>How to find out what happened to yours</h2>
+<ol><li><b>Run it more than once.</b> Try the same prompt three to five times in fresh chats, on both models if the old one is still available.</li><li><b>Check the other layers.</b> Did your files, settings, saved instructions or memory change too?</li><li><b>Name the difference.</b> Is the answer wrong, or just shorter, longer or in a different format? The new one may even be fixing an old mistake.</li><li><b>Fill in the blank.</b> Replace “keep it brief” with “under 150 words.” Add an example of a good answer.</li><li><b>Keep a small test set.</b> Save five to ten real questions with answers you’ve verified. Run them whenever the model changes.</li></ol>
+<p>Step five matters most. Without it, you have an impression. With it, you have evidence.</p>
+<h2>So, did it go backwards?</h2>
+<p>Maybe. But “it’s dumber” is one possible explanation out of several. It could be normal variation, a gap in your prompt, a changed setting, a bug, or a real loss on your kind of task. You can’t tell which from a single answer.</p>
+<p>AI can draft the number. Only you can sign off on it. That was true of the old model, and it’s true of the new one.</p>
+<h2>Sources</h2>
+<ul class="sources"><li>Chen, Zaharia and Zou, <a href="https://arxiv.org/abs/2307.09009v3" target="_blank" rel="noopener">How Is ChatGPT’s Behavior Changing over Time?</a> (2023)</li><li>The Batch, <a href="https://www.deeplearning.ai/the-batch/chatgpts-behavior-change-over-time" target="_blank" rel="noopener">ChatGPT’s behavior change over time</a></li><li>Scientific American, <a href="https://www.scientificamerican.com/article/yes-ai-models-can-get-worse-over-time/" target="_blank" rel="noopener">Yes, AI Models Can Get Worse over Time</a> (2023)</li><li>Towards Data Science, <a href="https://towardsdatascience.com/why-temperature-0-isnt-deterministic/" target="_blank" rel="noopener">Why Temperature 0 Isn’t Deterministic</a> (2026), on the Thinking Machines Lab experiment</li><li>Anthropic, <a href="https://anthropic.com/engineering/a-postmortem-of-three-recent-issues" target="_blank" rel="noopener">A postmortem of three recent issues</a> (2025)</li><li>InfoQ, <a href="https://infoq.com/news/2026/05/anthropic-claude-code-postmortem" target="_blank" rel="noopener">Claude Code quality postmortem</a> (2026)</li><li>Anthropic, <a href="https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices" target="_blank" rel="noopener">Prompting best practices</a></li></ul>
+<div class="post-cta">
+<a class="btn btn-gold" href="/#free">Get the free guide</a>
+<a class="btn btn-ink" href="https://community.analystsplaybook.ai/c/base-plays" target="_blank" rel="noopener">Start Base Plays · $27</a>
+</div>
+<p class="human gold-text" style="font-size:24px;margin-top:36px">Move faster. Stand behind every number.</p>
+</article>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div>
+      <img src="/assets/logo-light-bg.png" alt="The Analyst's Playbook" width="111" height="40">
+      <p class="tagline">Move faster. Stand behind every number.</p>
+    </div>
+    <div>© 2026 The Analyst's Playbook · <a href="/terms">Terms of Use</a> · <a href="/privacy">Privacy Policy</a> · <a href="/refunds">Refund Policy</a> · <a href="/template-license">Template License</a> · <a href="/disclaimer">Course Disclaimer</a> · <a href="mailto:support@analystsplaybook.ai">support@analystsplaybook.ai</a></div>
+  </div>
+</footer>
+
+</body>
+</html>
