@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Switch AI tools. Does your answer change? | The Analyst's Playbook</title>
+<meta name="description" content="The same analysis, run once each in Copilot, Claude, ChatGPT and Gemini with the same rules, checks and log. Lee Ann shows what matched, what didn’t, and what one test can’t tell you.">
+<link rel="canonical" href="https://analystsplaybook.ai/articles/does-your-answer-change-when-you-switch-ai-tools">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://analystsplaybook.ai/articles/does-your-answer-change-when-you-switch-ai-tools">
+<meta property="og:title" content="Switch AI tools. Does your answer change?">
+<meta property="og:description" content="The same analysis, run once each in Copilot, Claude, ChatGPT and Gemini with the same rules, checks and log. Lee Ann shows what matched, what didn’t, and what one test can’t tell you.">
+<meta property="og:image" content="https://analystsplaybook.ai/assets/og-does-your-answer-change-when-you-switch-ai-tools.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://analystsplaybook.ai/assets/og-does-your-answer-change-when-you-switch-ai-tools.png">
+<meta name="theme-color" content="#36393D">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png?v=steel">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=steel">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&family=DM+Sans:wght@400;600;700&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css?v=20261222a">
+<style>
+.post .layers{width:100%;border-collapse:collapse;margin:0 0 28px;border-top:4px solid var(--steel);font-size:16px;line-height:1.5}
+.post .layers th{font-size:12px;letter-spacing:.12em;text-transform:uppercase;text-align:left;color:var(--steel);background:var(--mist);padding:12px 14px}
+.post .layers td{padding:14px;border-bottom:1px solid var(--mist-rule);vertical-align:top;color:#3c3833}
+.post .layers td:first-child{font-weight:700;color:var(--text)}
+.post ol{padding-left:24px}
+.post .sources li{font-size:16px;line-height:1.5}
+@media (max-width:560px){
+.post .layers thead{position:absolute;left:-9999px}
+.post .layers tr{display:block;padding:14px 0;border-bottom:1px solid var(--mist-rule)}
+.post .layers td{display:block;padding:2px 0;border:0}
+.post .layers td[data-l]::before{content:attr(data-l) ": ";font-weight:600;color:var(--steel)}
+}
+.post .post-cta .btn-gold{color:#fff}
+@media (max-width:560px){.post .series-head svg{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ============ EDIT: announcement strip ============ -->
+
+<header class="site-head">
+  <div class="wrap">
+    <a href="/" aria-label="The Analyst's Playbook home"><img src="/assets/logo-light-bg.png" alt="The Analyst's Playbook" width="155" height="56"></a>
+    <nav class="nav" aria-label="Main">
+      <a href="/#modules">What's inside</a>
+      <a href="/#courses">Courses</a>
+      <a href="/#about">About</a>
+      <a class="login" href="https://community.analystsplaybook.ai/login" target="_blank" rel="noopener">Member login</a>
+      <a class="btn btn-gold" href="https://community.analystsplaybook.ai/c/base-plays" target="_blank" rel="noopener">Start Base Plays</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main"><article class="legal post">
+<header class="series-head">
+<svg viewBox="0 0 150 90" aria-hidden="true"><g fill="#8FB0CC"><rect x="8" y="62" width="18" height="28" opacity=".3"/><rect x="38" y="48" width="18" height="42" opacity=".4"/><rect x="68" y="34" width="18" height="56" opacity=".5"/><rect x="98" y="18" width="18" height="72" opacity=".65"/></g><polyline points="17,40 47,54 77,26 107,8" fill="none" stroke="#3F5F7D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><g fill="#3F5F7D"><circle cx="17" cy="40" r="2.5"/><circle cx="47" cy="54" r="2.5"/><circle cx="77" cy="26" r="2.5"/></g><circle cx="107" cy="8" r="4" fill="#D4A945"/></svg>
+<p class="series"><b>The Playbook</b> / 03 · December 2026</p>
+<h1 class="caps">Switch AI tools. <span class="human gold-text">Does your answer change?</span></h1>
+<p class="byline muted">By Lee Ann · The Analyst's Playbook</p>
+</header>
+<p>One analyst on your team uses Copilot. Another uses ChatGPT. If they both work on the same question, will they bring you the same answer? And if they don’t, can anyone show you why?</p>
+<p>That’s a real risk for whoever signs off on the number. So we tested it. On December 30, 2026, we took one business question through four AI tools: Copilot, Claude, ChatGPT and Gemini. Each one got the same data, the same prompts, and the same setup rules.</p>
+<p>All four recommended the same decision.</p>
+<p><em>The company and its data are made up for teaching. The test was real.</em></p>
+<h2>The question</h2>
+<p>Bayou Comfort, our made-up heating and cooling company, put more parts on its trucks at two of its four branches. The owner wanted to know whether to do the same at all four.</p>
+<p>The rule was set ahead of time. Restock everywhere only if the first-visit fix rate on cooling repairs is above 76% and return visits for a missing part fall by at least half.</p>
+<h2>The setup</h2>
+<p>We didn’t type a question and hope for the best. Every tool worked inside the same structure, which I call a harness: your own rules, checks, and log, wrapped around whichever AI tool you use.</p>
+<ul><li><b>Rules first.</b> Standing instructions told the tool how to work before it saw a question.</li><li><b>Agree on the question.</b> The tool had to ask what it didn’t know before it analyzed anything.</li><li><b>Check the evidence.</b> Every finding got a label for how sure we could be.</li><li><b>Write one page.</b> The brief had a fixed format: finding, confidence, recommendation, and rationale.</li><li><b>Log the run.</b> Each prompt got a row in a log.</li></ul>
+<h2>What matched</h2>
+<table class="layers"><thead><tr><th>What we compared</th><th>All four tools</th></tr></thead><tbody><tr><td>Fix rate at the test branches</td><td data-l="All four tools">69.2% before, 77.5% after</td></tr><tr><td>Fix rate at the comparison branches</td><td data-l="All four tools">68.8% before, 69.6% after</td></tr><tr><td>Return visits for a missing part</td><td data-l="All four tools">39 before, 7 after</td></tr><tr><td>When new information came in</td><td data-l="All four tools">Withdrew the 77.5% and corrected it</td></tr><tr><td>Decision</td><td data-l="All four tools">Don’t restock all four branches yet</td></tr></tbody></table>
+<p>I had the first three rows recounted from the data file, separately from the four tools. They matched.</p>
+<p>The effort was close too. Each run took 28 to 31 messages, and every tool asked two or three questions of its own before we agreed on the scope.</p>
+<h2>What didn’t match</h2>
+<p>The decision was the same, but the four briefs weren’t interchangeable.</p>
+<ul><li><b>They counted return visits differently.</b> The drop from 39 to 7 included recent calls whose outcome wasn’t final. One brief reported the drop with no warning. One limited its rate to earlier calls. Two flagged that the figure still needed checking.</li><li><b>They were not equally careful about a number we gave them.</b> The final fix rate, 74.3%, came from us, not from the file the tools had. Three briefs said so. One simply called it confirmed.</li><li><b>They needed different amounts of help.</b> Beyond the corrections we planned, we stepped in one to five times per run. Most of those fixes were to the log.</li><li><b>They kept score differently.</b> The logs agreed with our count of the turns. Their estimates of how much text the AI read differed by more than 10 times, so I wouldn’t compare costs across tools from those logs yet.</li></ul>
+<p>The first one matters most. An owner reading only one of those briefs could have come away more confident about the return visits than the data allowed. A recount of the final calls showed a 52% drop. That still met the rule, but only narrowly.</p>
+<p>The fix is one more line in the prompt that writes the brief: “Use the same date range for every result. If a figure covers a different range, say so next to it.” We haven’t tested that line yet.</p>
+<h2>What this test can’t tell you</h2>
+<ul><li><b>It was one run per tool.</b> That shows the four agreed once. To call the results repeatable, we’d need to run each tool several times.</li><li><b>There was no run without the harness.</b> I believe the structure is why the answers lined up, but this test didn’t measure that.</li><li><b>We supplied the final fix rate.</b> The four tools agreeing on 74.3% isn’t evidence. The earlier numbers, which each tool worked out for itself, are.</li><li><b>The runs weren’t identical.</b> I ran Claude myself. Claude, working in my browser, ran the other three from the same script. Some answers were worded differently, one tool got a little more background, and one setup prompt was updated between runs.</li><li><b>It doesn’t name a winner.</b> One run each, on different models, can’t tell you which tool is best.</li></ul>
+<h2>What a leader can take from it</h2>
+<p>You may not need to settle on one AI tool before you set your standards. The rules, checks, and log can stay the same while the tool changes.</p>
+<p>And when an answer does change, the record helps you find out why. We could trace the return-visit difference because every run left its brief, its evidence labels, and its log behind.</p>
+<h2>Try it with your team</h2>
+<ol><li><b>Choose one question you’ve already answered</b> and checked by hand.</li><li><b>Give two tools the same setup.</b> Use the same data, prompts, and brief format. Use only data your company allows in both tools.</li><li><b>Compare the numbers first,</b> then the date range behind each one, then the wording.</li><li><b>Log every correction.</b> Note what was wrong and who caught it.</li><li><b>Run it again.</b> Three runs per tool will tell you more than one.</li></ol>
+<p>Then measure one thing: the share of figures that match your checked answer. That’s a number you can bring to a meeting.</p>
+<p>AI does the legwork. A person makes the call. That was true in all four tools.</p>
+<p><b>Base Plays</b>, my $27 starter course, includes this practice run, the prompts we used, and demos of the practice run in each of the four tools.</p>
+<p class="muted" style="font-size:15px">Tools as tested on December 30, 2026: Microsoft Copilot (Auto), Claude (Opus 5.6), ChatGPT (GPT-6.2 Instant), and Google Gemini (Auto, then a lighter model). These tools change often, so your results may differ. The Analyst’s Playbook isn’t affiliated with or endorsed by any of these companies.</p>
+<div class="post-cta">
+<a class="btn btn-gold" href="/#free">Get the free guide</a>
+<a class="btn btn-ink" href="https://community.analystsplaybook.ai/c/base-plays" target="_blank" rel="noopener">Start Base Plays · $27</a>
+</div>
+<p class="human gold-text" style="font-size:24px;margin-top:36px">Human judgment. Controlled spend.</p>
+</article>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div>
+      <img src="/assets/logo-light-bg.png" alt="The Analyst's Playbook" width="111" height="40">
+      <p class="tagline">Human judgment. Controlled spend.</p>
+    </div>
+    <div>© 2026 The Analyst's Playbook · <a href="/terms">Terms of Use</a> · <a href="/privacy">Privacy Policy</a> · <a href="/refunds">Refund Policy</a> · <a href="/template-license">Template License</a> · <a href="/disclaimer">Course Disclaimer</a> · <a href="mailto:support@analystsplaybook.ai">support@analystsplaybook.ai</a></div>
+  </div>
+</footer>
+
+</body>
+</html>
